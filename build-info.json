@@ -1,0 +1,20 @@
+{
+  "app": "PRESIDENTIAL EMPIRE",
+  "buildId": "6a0352ffecfc",
+  "maplibre": "6.21.0",
+  "minChrome": 100,
+  "inputs": 24,
+  "files": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ATTRIBUTION.md": "e6a656b9a8f772ae9cee249896d4d837044a9bc08aef85a3d974094971fcd294",
+    "LICENSE-maplibre-gl.txt": "ee5fc05a0677eaf69601d2c7db0d9ecd6cc27c3abc1d0733bc9ed34707cf8ef2",
+    "data/countries-50m.geojson": "c3ed978de3909743c525c8bdaed3e0597780da8a5ece1b22e05f471237bde8ae",
+    "data/countries-50m.manifest.json": "ee4ce375d53cd4ec067311f610de6fb09b773bc90b59a9c7a2975998bbbd6d30",
+    "index.html": "5efe71ee44498e784873cb5703389681281b003ef7c299c591c787a491a35ebd",
+    "main.js": "c8ed71bea4ac7fa016502d006a0dfd87d6dcdd5c3ca5d5617499cfd09d646de3",
+    "maplibre-gl-worker.mjs": "ca8f8620e73ccfbb761624c9a54773630c7e2cff6ce1d2db52839a801aaddba8",
+    "maplibre-gl.css": "a90798a1953017790e590f7e1bd35ff103a8a4263972cb47290b78adf86f8c20",
+    "sim.worker.js": "91367c89ef942ba612f185dd947ecad809124473542cc60b013e742848e9cc89",
+    "sw.js": "903770fa555c4c638d42e5f331164627e9d15f9ac0653e0a166706e3575b1134"
+  }
+}
